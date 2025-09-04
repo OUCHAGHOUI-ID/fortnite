@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Win 5000 Fortnite V-Bucks</title>
+  <style>
+    * {margin: 0; padding: 0; box-sizing: border-box;}
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);
+      background-size: 400% 400%;
+      animation: gradientBG 12s ease infinite;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+      color: #fff;
+    }
+    @keyframes gradientBG {
+      0% {background-position: 0% 50%;}
+      50% {background-position: 100% 50%;}
+      100% {background-position: 0% 50%;}
+    }
+    .card {
+      background: rgba(255, 255, 255, 0.08);
+      border-radius: 20px;
+      padding: 30px;
+      max-width: 600px;
+      width: 90%;
+      text-align: center;
+      backdrop-filter: blur(15px);
+      box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+      animation: float 6s ease-in-out infinite;
+    }
+    @keyframes float {
+      0%, 100% { transform: translateY(0);}
+      50% { transform: translateY(-15px);}
+    }
+    .card img {
+      width: 100%;
+      border-radius: 15px;
+      margin-bottom: 20px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.4);
+    }
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 15px;
+      background: linear-gradient(90deg, #ffcc00, #ff0077, #00eaff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      font-weight: 800;
+    }
+    p {
+      font-size: 1.1rem;
+      margin-bottom: 25px;
+      opacity: 0.9;
+    }
+    .btn {
+      display: inline-block;
+      background: linear-gradient(45deg, #ff0077, #ff3399, #ff0077);
+      background-size: 300% 100%;
+      color: white;
+      text-decoration: none;
+      padding: 15px 45px;
+      font-size: 1.3rem;
+      font-weight: bold;
+      border-radius: 50px;
+      box-shadow: 0 0 25px rgba(255, 0, 119, 0.8);
+      transition: 0.3s;
+      animation: glow 3s linear infinite;
+    }
+    .btn:hover { transform: scale(1.08);}
+    @keyframes glow {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+    .timer {
+      margin-top: 30px;
+      font-size: 1.4rem;
+      font-weight: bold;
+      color: #ff4444;
+      background: rgba(255, 255, 255, 0.12);
+      padding: 15px 30px;
+      border-radius: 15px;
+      display: inline-block;
+      box-shadow: inset 0 0 15px rgba(255, 50, 50, 0.7);
+      letter-spacing: 1px;
+    }
+    .footer {
+      margin-top: 25px;
+      font-size: 0.9rem;
+      opacity: 0.7;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <!-- Image ajoutée -->
+    <img src="366367_O.jpg" alt="Fortnite Gift">
+
+    <h1>🎁 Win 5000 Fortnite V-Bucks!</h1>
+    <p>Join now and claim your chance to get 5000 V-Bucks for your Fortnite account.</p>
+    <a href="https://singingfiles.com/show.php?l=0&u=1604268&id=57976" class="btn">🚀 Join Now</a>
+    
+    <div class="timer" id="countdown">⏳ Offer ends in: 10:00</div>
+    
+    <div class="footer">
+      ⚠️ This offer is only available in New Zealand (Apple iOS).
+    </div>
+  </div>
+
+  <script>
+    // Countdown 10 minutes
+    let time = 10 * 60;
+    function updateTimer() {
+      let minutes = Math.floor(time / 60);
+      let seconds = time % 60;
+      seconds = seconds < 10 ? "0" + seconds : seconds;
+      document.getElementById("countdown").textContent = "⏳ Offer ends in: " + minutes + ":" + seconds;
+      time--;
+      if (time < 0) {
+        document.getElementById("countdown").textContent = "❌ Offer expired!";
+      }
+    }
+    setInterval(updateTimer, 1000);
+  </script>
+</body>
+</html>
